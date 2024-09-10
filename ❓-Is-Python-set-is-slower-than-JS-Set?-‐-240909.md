@@ -5,6 +5,7 @@ in many cases, **Python's `set`** can be slower than **JavaScript's `Set`**, and
 The differences aren't just due to the specific code but are more about how **Python** and **JavaScript** are fundamentally designed and optimized. For small datasets, the difference may be negligible, but for larger ones, JavaScript might outperform Python in certain set-based operations due to engine-level optimizations.
 
 ## 400ms vs 70ms
+
 ![image](https://github.com/user-attachments/assets/3ee0a366-af09-40f6-b12b-61109e86f4de)
 
 ```js
@@ -20,6 +21,9 @@ class Solution:
     def containsDuplicate(self, nums: List[int]) -> bool:
         return len(nums) != len(set(nums))
 ```
+
+> See the example problem at leetcode: https://leetcode.com/problems/contains-duplicate/
+
 
 ## What is GIL?
 
